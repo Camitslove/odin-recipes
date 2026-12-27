@@ -1,2 +1,2 @@
 # odin-recipes
-The Odin Project - Recipes Website Project
+Recipe websites using HTML skills learned in previous lessons.
